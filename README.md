@@ -2,6 +2,8 @@
 
 [![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
 
+> 💬 **Une question, une idée, un bug ?** Rejoignez le Discord Nexus : https://discord.gg/KV7V337FuM
+
 ![Licence MIT](https://img.shields.io/badge/licence-MIT-blue) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-module%20complémentaire-41BDF5) ![Langue](https://img.shields.io/badge/langue-français-green)
 
 Repère les **fichiers `packages/*.yaml` et les automatisations qui ne servent plus**, explique pourquoi,
